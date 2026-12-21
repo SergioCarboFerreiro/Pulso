@@ -1,10 +1,35 @@
-# Pulso SDK
+# Pulso
+
+Convierte un móvil o una tableta Android en un panel de atajos para Windows. Con un toque puedes abrir programas y carpetas, controlar la música o enviar una combinación de teclas a la ventana activa.
+
+**[Descargar para Windows x64](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.0.0/Pulso.exe)** · **[Descargar para Android](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.0.0/Pulso.apk)** · [Versión 1.0.0](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.0.0)
+
+![Panel de Pulso en Android con doce botones y cinco páginas](docs/pulso-android.png)
+
+## Cómo empezar
+
+1. **En Windows**, descarga y abre [Pulso.exe](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.0.0/Pulso.exe). Pulsa **Vincular móvil**.
+2. **En Android 4.4 o posterior**, descarga e instala [Pulso.apk](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.0.0/Pulso.apk). Abre la aplicación.
+3. **Conecta los dos equipos a la misma red de confianza**. El PC puede usar un cable de red. Escribe en el móvil la IP que aparece en el editor de Windows y pulsa **Conectar**.
+4. **Compara los ocho caracteres** de ambas pantallas. Si coinciden, acepta la vinculación en Windows.
+
+Pulso incluye cinco páginas con 60 botones. Los accesos a programas se buscan en el escritorio y el menú Inicio de cada PC. Para personalizar un botón, selecciónalo en Windows, elige el nombre, icono, color y acción y pulsa **Guardar**. Los cambios se reflejan en el móvil. Arrastra los botones para ordenarlos y desliza en el móvil para cambiar de página.
+
+### Requisitos y ayuda
+
+- El EXE para Windows x64 incluye .NET. Si el editor no se abre por falta de WebView2, instala [WebView2 Runtime de Microsoft](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download).
+- Windows puede mostrar «Editor desconocido» porque el EXE no tiene firma de editor. El APK está firmado con la clave del proyecto y se instala fuera de Google Play. Puedes comprobar las sumas SHA-256 en la [página de descarga](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.0.0).
+- Si el móvil no conecta, revisa la IP y el permiso del cortafuegos para Pulso en tu red de confianza. Evita las redes de invitados que aíslan los dispositivos. Vuelve a pulsar **Vincular móvil** si han pasado tres minutos.
+- El PC debe permanecer encendido y desbloqueado. Cerrar la ventana deja Pulso en la bandeja del sistema. Para cerrarlo del todo, haz clic derecho en el icono junto al reloj y elige **Salir**.
+- Solo se puede vincular un móvil a la vez. Para cambiarlo, usa **Desvincular** en Windows y **Olvidar equipo** en Android.
+
+## Pulso SDK para desarrolladores
 
 Crea un panel de botones desde C# y conecta cada pulsación con una función de tu aplicación. Pulso ofrece diseños de hasta 12 páginas, 12 posiciones por página, ocho colores y 182 identificadores de iconos. Puedes probar la lógica localmente o conectar un cliente compatible por la red local.
 
-**.NET 8 y .NET 10** · **MIT** · [Descargar paquete](https://github.com/SergioCarboFerreiro/Pulso/releases/latest) · [Ejemplo](examples/Contador) · [Protocolo](docs/PROTOCOLO.md) · [Iconos](docs/ICONOS.md)
+**.NET 8 y .NET 10** · **MIT** · [Descargar SDK](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v0.1.0) · [Ejemplo](examples/Contador) · [Protocolo](docs/PROTOCOLO.md) · [Iconos](docs/ICONOS.md)
 
-Este repositorio contiene la librería y el ejemplo de consola. Las aplicaciones de escritorio y Android quedan fuera de este repositorio. El SDK no instala programas ni ejecuta comandos del sistema por su cuenta.
+El código del repositorio corresponde a la librería y al ejemplo de consola. Las aplicaciones de Windows y Android están en [GitHub Releases](https://github.com/SergioCarboFerreiro/Pulso/releases). Para usar los botones del móvil con el editor de Windows basta con las dos descargas del inicio.
 
 ## Prueba el contador en un minuto
 
@@ -115,4 +140,4 @@ Las pruebas usan una conexión TLS de bucle local con puertos temporales. No nec
 
 ## Licencia
 
-[MIT](LICENSE). Los nombres de iconos permiten seleccionar los recursos del cliente. El paquete no contiene imágenes ni binarios de las aplicaciones.
+El SDK y el ejemplo se ofrecen bajo [licencia MIT](LICENSE). Consulta los [avisos de componentes de terceros](docs/THIRD-PARTY-NOTICES.txt) de las aplicaciones.
