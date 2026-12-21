@@ -51,6 +51,10 @@ Para enviar una pulsación el cliente utiliza los índices de página y posició
 
 El cliente no decide qué comando ejecutar. El servidor resuelve la posición en su propia copia del panel. Consulta [las pruebas de integración](../tests/Pulso.Tests/ServerTests.cs) para ver una implementación mínima de un cliente de prueba local.
 
+## Nombres en inglés en la aplicación 1.2
+
+El editor de Windows puede enviar un campo opcional `nameEn` en cada página y `labelEn` en cada botón de serie. Un cliente configurado en inglés usa ese texto cuando existe. Si el campo falta o es nulo, conserva `name` o `label`. Los nombres personalizados se muestran tal como los escribió el usuario. Cambiar el idioma de la interfaz no cambia la versión del panel ni los índices de las pulsaciones.
+
 ## Iconos opcionales en la aplicación 1.1
 
 El editor de Windows puede añadir el campo `art` a una tecla. Si contiene 64 dígitos hexadecimales en mayúsculas, identifica un PNG por su SHA-256. Los clientes que solo admiten `icon` pueden ignorarlo. El SDK 0.1.0 sigue enviando únicamente los símbolos de su catálogo.

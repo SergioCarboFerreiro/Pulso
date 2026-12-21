@@ -1,4 +1,4 @@
-Pulso 1.1.0 - Third-party notices
+Pulso 1.2.0 - Third-party notices
 
 ===== Web shortcut icons =====
 
