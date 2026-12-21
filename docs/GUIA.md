@@ -54,6 +54,8 @@ Si todavía usas la versión 1.0 en uno de los dispositivos, seguirás viendo lo
 
 Cuando aparezca **Conectado**, toca **Calculadora** en la página **Inicio** del móvil. La calculadora se abrirá en Windows. Pulso recuerda el equipo para la próxima vez.
 
+[![Inicio en Android con los iconos de Steam, VS Code, Calculadora y Recorte](pulso-android.png)](pulso-android.png)
+
 ## Botones
 
 ### Abrir un programa instalado
@@ -62,6 +64,10 @@ Cuando aparezca **Conectado**, toca **Calculadora** en la página **Inicio** del
 2. En **Acción**, selecciona **Programa, archivo o carpeta**.
 3. Pulsa **Buscar en Inicio y Escritorio**. Escribe el nombre del programa y elígelo. Si no aparece, usa **Archivo** para seleccionar el ejecutable o un acceso directo. Para abrir una carpeta, pulsa **Carpeta**.
 4. Revisa el nombre y el icono que ha encontrado Windows, elige un color y pulsa **Guardar**. Prueba el botón en el móvil.
+
+En este panel, **Unity Hub** y **Git Bash** abren programas del PC, **Documentos** abre una carpeta y **Drive** abre la web en el navegador.
+
+[![Página Accesos con programas del PC, carpetas y webs](img/accesos.png)](img/accesos.png)
 
 Los accesos dependen del equipo. Si mueves o desinstalas un programa, tendrás que volver a elegir la ruta de ese botón.
 
@@ -100,6 +106,18 @@ Desliza hasta **Multimedia**. Puedes mantener pulsados **Subir volumen** y **Baj
 - **Páginas.** Pulsa **+** para crear una página. Usa **Editar página** para cambiarle el nombre o eliminarla. Cada página contiene 12 posiciones y puedes tener hasta 12 páginas.
 - **Pantalla.** En Android, abre la rueda dentada para cambiar la vibración o mantener la pantalla encendida. El panel se adapta a la orientación del móvil.
 - **Cierre.** Cerrar la ventana de Windows deja Pulso en la bandeja del sistema. Haz doble clic en el icono para volver al editor o clic derecho y **Salir** para cerrar la aplicación.
+
+### El móvil en vertical
+
+Al girar el móvil, los doce botones pasan de cuatro columnas a tres. Se conserva el orden de lectura. Por ejemplo, **Steam** pasa del final de la primera fila al principio de la segunda. Toca las flechas para cambiar de página o el nombre de la página para ver la lista.
+
+<p align="center">
+  <a href="pulso-android.png"><img src="pulso-android.png" width="70%" alt="Inicio en horizontal, con cuatro columnas"></a>
+  &nbsp;
+  <a href="img/vertical.png"><img src="img/vertical.png" width="22%" alt="Inicio en vertical, con tres columnas"></a>
+</p>
+
+[Ver las cinco páginas y el editor de Windows](../README.md#galería)
 
 ## Cambiar de equipo
 

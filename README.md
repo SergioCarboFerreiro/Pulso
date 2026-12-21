@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.1.0">v1.1.0</a> &nbsp; · &nbsp;
+  <a href="#galería">Galería</a> &nbsp; · &nbsp;
   <a href="docs/GUIA.md">Guía visual</a> &nbsp; · &nbsp;
   <a href="#preguntas-frecuentes">Ayuda</a> &nbsp; · &nbsp;
   <a href="docs/SDK.md">SDK .NET</a>
@@ -33,6 +34,23 @@ Prueba el botón **Calculadora** de la página **Inicio**. Si se abre la calcula
 > [!NOTE]
 > El QR descarga la aplicación de Android. La vinculación se hace dentro de Pulso. El EXE incluye .NET y puede aparecer como «Editor desconocido». Consulta los [requisitos y avisos de instalación](docs/GUIA.md#instalación).
 
+## Galería
+
+Estas capturas muestran las cinco páginas de un panel de ejemplo y su editor en Windows. **Pulsa una imagen para ampliarla.**
+
+| Inicio | Accesos |
+| :---: | :---: |
+| [![Inicio con Steam, VS Code y Calculadora](docs/pulso-android.png)](docs/pulso-android.png) | [![Accesos a programas, carpetas y servicios web](docs/img/accesos.png)](docs/img/accesos.png) |
+| Abre **Steam** o haz un **Recorte**. | Entra en **Drive** o abre **Documentos**. |
+| **Multimedia** | **Edición** |
+| [![Multimedia con Spotify y YouTube](docs/img/multimedia.png)](docs/img/multimedia.png) | [![Atajos de copiar, pegar, deshacer y guardar](docs/img/edicion.png)](docs/img/edicion.png) |
+| Mantén pulsado **Bajar volumen**. | Toca **Deshacer** en la aplicación activa. |
+| **Ventanas** | **Editor de Windows** |
+| [![Mover, maximizar y cambiar de ventana](docs/img/ventanas.png)](docs/img/ventanas.png) | [![Editor de Windows con el atajo de Recorte](docs/img/inicio-pc.png)](docs/img/inicio-pc.png) |
+| Acopla la ventana con **Izquierda**. | Asigna **Win + Shift + S** a **Recorte**. |
+
+[Ver el panel en vertical](docs/GUIA.md#el-móvil-en-vertical) · [Cambiar un icono](docs/GUIA.md#iconos) · [Comparar los códigos de vinculación](docs/GUIA.md#vinculación)
+
 ## Personaliza el panel
 
 Empiezas con **5 páginas y 60 botones**. Desliza el dedo para cambiar de página. En Windows, arrastra los botones para ordenarlos o pulsa **+** para crear una página nueva.
@@ -47,8 +65,6 @@ Empiezas con **5 páginas y 60 botones**. Desliza el dedo para cambiar de págin
 ### Reconoce tus aplicaciones de un vistazo
 
 En el editor, elige **Programa, archivo o carpeta → Buscar en Inicio y Escritorio**. Al seleccionar un programa, Pulso lee su icono en tu PC. Pulsa **Guardar** y aparecerá también en el móvil.
-
-![Página Accesos con los iconos de Unity Hub, Git Bash, Docker, LM Studio, carpetas de Windows y servicios web](docs/img/accesos.png)
 
 Puedes [elegir un símbolo o recuperar el icono original](docs/GUIA.md#iconos). Los programas y sus iconos dependen de cada equipo.
 
