@@ -15,14 +15,14 @@
     <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
     <Description>Build local button panels for the Pulso Android client from .NET. Receive button events and update layouts over a paired LAN connection.</Description>
     <PackageTags>pulso;android;buttons;lan;macropad;remote-control</PackageTags>
-    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageReadmeFile>SDK.md</PackageReadmeFile>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <DebugType>embedded</DebugType>
     <Deterministic>true</Deterministic>
   </PropertyGroup>
   <ItemGroup>
-    <None Include="../../README.md" Pack="true" PackagePath="" />
+    <None Include="../../docs/SDK.md" Pack="true" PackagePath="" />
     <None Include="../../LICENSE" Pack="true" PackagePath="" />
     <None Include="../../docs/PROTOCOLO.md" Pack="true" PackagePath="docs" />
     <None Include="../../docs/ICONOS.md" Pack="true" PackagePath="docs" />
