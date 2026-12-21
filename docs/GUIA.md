@@ -1,4 +1,4 @@
-[← Volver a Pulso](../README.md) · [English guide](ENGLISH.md) · [Descargas y sumas SHA-256](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.2.0)
+[← Volver a Pulso](../README.md) · [English guide](ENGLISH.md) · [Descargas y sumas SHA-256](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.3.0)
 
 # Guía de Pulso
 
@@ -10,11 +10,11 @@ El móvil muestra el panel y envía la posición del botón que tocas. El PC bus
 
 ### En Windows x64
 
-1. Descarga [Pulso.exe](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.2.0/Pulso.exe) y guárdalo en una carpeta donde lo puedas dejar.
+1. Descarga [Pulso.exe](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.exe) y guárdalo en una carpeta donde lo puedas dejar.
 2. Ábrelo con doble clic. El ejecutable incluye .NET. Si aparece un error de WebView2, instala [WebView2 Runtime de Microsoft](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download) y vuelve a abrir Pulso.
 3. Pulsa **Vincular móvil** en la esquina superior derecha.
 
-El EXE no tiene firma de editor. Windows puede mostrar «Editor desconocido». Puedes comparar la suma SHA-256 de tu archivo con la publicada en [GitHub Releases](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.2.0). Si lo descargaste en la carpeta Descargas, abre PowerShell allí y ejecuta el siguiente comando.
+El EXE no tiene firma de editor. Windows puede mostrar «Editor desconocido». Puedes comparar la suma SHA-256 de tu archivo con la publicada en [GitHub Releases](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.3.0). Si lo descargaste en la carpeta Descargas, abre PowerShell allí y ejecuta el siguiente comando.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 .\Pulso.exe
@@ -22,9 +22,9 @@ Get-FileHash -Algorithm SHA256 .\Pulso.exe
 
 ### En Android 4.4 o posterior
 
-<a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.2.0/Pulso.apk"><img align="right" width="135" src="img/qr-android-1.2.png" alt="QR para descargar el APK de Pulso"></a>
+<a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.apk"><img align="right" width="135" src="img/qr-android-1.3.png" alt="QR para descargar el APK de Pulso"></a>
 
-1. Abre [Pulso.apk](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.2.0/Pulso.apk) en el móvil o escanea el QR con la cámara. También puedes copiar el archivo desde el PC por USB.
+1. Abre [Pulso.apk](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.apk) en el móvil o escanea el QR con la cámara. También puedes copiar el archivo desde el PC por USB.
 2. Abre el APK desde **Descargas** o **Archivos** e instálalo. Android puede pedir permiso para instalar aplicaciones desde ese origen. Puedes retirarlo después.
 3. Abre **Pulso**. Verás una casilla para la IP del PC.
 
@@ -33,8 +33,8 @@ El APK está firmado con la clave del proyecto y se distribuye fuera de Google P
 ## Actualizar Pulso
 
 1. Guarda los cambios en el PC. Junto al reloj de Windows, haz clic derecho en el icono de Pulso y elige **Salir**.
-2. Sustituye el EXE anterior por [Pulso.exe 1.2.0](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.2.0/Pulso.exe) y ábrelo.
-3. En el mismo móvil, instala [Pulso.apk 1.2.0](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.2.0/Pulso.apk) sobre la versión anterior. Si Android te pregunta, elige **Actualizar**. No desinstales Pulso ni borres sus datos.
+2. Sustituye el EXE anterior por [Pulso.exe 1.3.0](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.exe) y ábrelo.
+3. Si ya tienes el APK 1.2.0, sáltate este paso. Si usas un APK anterior, instala [Pulso.apk 1.2.0](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.apk) sobre la versión anterior. Si Android te pregunta, elige **Actualizar**. No desinstales Pulso ni borres sus datos.
 4. Abre Pulso en Android. Se conserva la vinculación y el móvil recibe los iconos de los botones que ya tenías.
 
 Si todavía usas la versión 1.0 en uno de los dispositivos, seguirás viendo los símbolos en el móvil.
@@ -50,7 +50,7 @@ Pulso empieza en español. Puedes usar el editor en español y el móvil en ingl
 | :---: | :---: |
 | [![Selector de idioma arriba a la derecha, en el editor](img/inicio-pc.png)](img/inicio-pc.png) | [![Selector de idioma en los ajustes de Android](img/idioma.png)](img/idioma.png) |
 
-Al cambiar a inglés, **Inicio** pasa a llamarse **Home** y **Recorte** se muestra como **Snipping Tool**. Tu panel, tus nombres personalizados y los atajos se mantienen. En paneles antiguos, Pulso reconoce los botones de serie por su nombre y su acción. Actualiza ambos dispositivos a la versión 1.2.0 para ver los nombres traducidos en Android.
+Al cambiar a inglés, **Inicio** pasa a llamarse **Home** y **Recorte** se muestra como **Snipping Tool**. Tu panel, tus nombres personalizados y los atajos se mantienen. En paneles antiguos, Pulso reconoce los botones de serie por su nombre y su acción. Para ver los nombres traducidos en el móvil, usa la versión 1.2.0 o posterior en ambos dispositivos.
 
 ## Vinculación
 
@@ -70,6 +70,26 @@ Cuando aparezca **Conectado**, toca **Calculadora** en la página **Inicio** del
 [![Inicio en Android con los iconos de Steam, VS Code, Calculadora y Recorte](pulso-android.png)](pulso-android.png)
 
 ## Botones
+
+### Arrastrar accesos
+
+Abre el editor de Windows y deja a la vista el escritorio o el Explorador de archivos. Arrastra un acceso directo hasta el panel. Cuando aparezca **Soltar aquí**, suelta el ratón. El botón se guarda y se sincroniza automáticamente.
+
+[![Arrastrar el acceso de un juego al cuarto hueco de la primera fila](img/soltar.png)](img/soltar.png)
+
+| Dónde sueltas el acceso | Qué hace Pulso |
+| --- | --- |
+| Un **+** vacío del panel | Coloca el botón en esa posición. |
+| El **+** junto a las páginas | Usa el primer hueco libre de la página actual. Si está llena, crea una página de aplicaciones. |
+| Un botón ocupado | Te muestra los dos nombres y te pide confirmación antes de reemplazarlo. |
+
+Puedes arrastrar hasta doce elementos juntos. El primero va a la posición elegida y el resto ocupa huecos libres. Si no caben y se ha alcanzado el límite de doce páginas, el grupo se queda sin añadir. Puedes volver a intentarlo en otra página.
+
+[![Android muestra League of Legends en la cuarta posición con su icono](img/soltar-android.png)](img/soltar-android.png)
+
+**Para juegos con lanzador**, arrastra el acceso directo del juego, por ejemplo `League of Legends.lnk`. Pulso conserva la ruta de ese acceso para que Windows aplique los argumentos del lanzador. El juego se abre cuando tocas el botón. Si mueves o borras el acceso, vuelve a elegirlo en el editor.
+
+También puedes arrastrar accesos `.url`, ejecutables, archivos y carpetas locales. Pulso acorta los nombres de más de 24 caracteres para que quepan en el botón. Puedes cambiarlos después.
 
 ### Abrir un programa instalado
 
