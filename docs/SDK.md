@@ -6,7 +6,7 @@ Crea un panel de botones desde C# y conecta cada pulsación con una función de 
 
 **.NET 8 y .NET 10** · **MIT** · [Descargar SDK](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v0.1.0) · [Ejemplo](https://github.com/SergioCarboFerreiro/Pulso/tree/main/examples/Contador) · [Protocolo](https://github.com/SergioCarboFerreiro/Pulso/blob/main/docs/PROTOCOLO.md) · [Iconos](https://github.com/SergioCarboFerreiro/Pulso/blob/main/docs/ICONOS.md)
 
-Si quieres usar los botones con el editor de Windows, [descarga las aplicaciones](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.0.0). Esta guía explica cómo implementar tu propio servidor en C#.
+Si quieres usar los botones con el editor de Windows, [descarga las aplicaciones](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.1.0). Esta guía explica cómo implementar tu propio servidor en C#.
 
 ## Prueba el contador sin teléfono
 
@@ -63,7 +63,7 @@ Los índices empiezan en cero. Las posiciones vacías se representan con `null`.
 
 ## Conecta un cliente
 
-Con [Pulso para Android](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.0.0/Pulso.apk) u otro cliente v1, ejecuta el mismo ejemplo en modo servidor. El primer comando muestra las IPv4 privadas detectadas. En el segundo, sustituye la IP de ejemplo por la del equipo que ejecuta la consola.
+Con [Pulso para Android](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.1.0/Pulso.apk) u otro cliente v1, ejecuta el mismo ejemplo en modo servidor. El primer comando muestra las IPv4 privadas detectadas. En el segundo, sustituye la IP de ejemplo por la del equipo que ejecuta la consola.
 
 ```sh
 dotnet run --project examples/Contador -- --help

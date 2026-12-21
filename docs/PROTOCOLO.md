@@ -50,3 +50,16 @@ Para enviar una pulsación el cliente utiliza los índices de página y posició
 - `error` incluye un mensaje genérico si falla el manejador. La excepción completa se comunica localmente mediante el evento `Error`.
 
 El cliente no decide qué comando ejecutar. El servidor resuelve la posición en su propia copia del panel. Consulta [las pruebas de integración](../tests/Pulso.Tests/ServerTests.cs) para ver una implementación mínima de un cliente de prueba local.
+
+## Iconos opcionales en la aplicación 1.1
+
+El editor de Windows puede añadir el campo `art` a una tecla. Si contiene 64 dígitos hexadecimales en mayúsculas, identifica un PNG por su SHA-256. Los clientes que solo admiten `icon` pueden ignorarlo. El SDK 0.1.0 sigue enviando únicamente los símbolos de su catálogo.
+
+Un cliente vinculado puede pedir una imagen que falte en su caché. Entrega la versión vigente del panel y el identificador de la tecla. Espera la respuesta antes de pedir la siguiente imagen y da prioridad a las pulsaciones.
+
+```json
+{"type":"icon","version":"<versión actual>","id":"<identificador art>"}
+{"type":"icon","id":"<identificador art>","png":"<PNG en base64>"}
+```
+
+El editor acepta únicamente identificadores de imágenes del panel actual. Si la versión cambia, responde con el nuevo `deck`. El cliente de Android comprueba la huella y limita cada PNG a 40 KiB y a 96 × 96 píxeles. Mientras carga la imagen o si la descarta, utiliza el símbolo de `icon`.

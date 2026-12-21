@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="docs/img/pulso.png" width="100%" alt="Pulso · Controla Windows desde tu Android. Vista del panel de doce botones.">
+  <img src="docs/img/pulso-1.1.png" width="100%" alt="Pulso · Controla Windows desde tu Android. Vista del panel de doce botones.">
 </p>
 
 <p align="center">
-  <a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.0.0/Pulso.exe"><img src="docs/img/windows.png" width="296" alt="Descargar Pulso.exe para Windows x64"></a>
+  <a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.1.0/Pulso.exe"><img src="docs/img/windows.png" width="296" alt="Descargar Pulso.exe para Windows x64"></a>
   &nbsp;
-  <a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.0.0/Pulso.apk"><img src="docs/img/android.png" width="296" alt="Descargar Pulso.apk para Android 4.4 o posterior"></a>
+  <a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.1.0/Pulso.apk"><img src="docs/img/android.png" width="296" alt="Descargar Pulso.apk para Android 4.4 o posterior"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.0.0">v1.0.0</a> &nbsp; · &nbsp;
+  <a href="https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.1.0">v1.1.0</a> &nbsp; · &nbsp;
   <a href="docs/GUIA.md">Guía visual</a> &nbsp; · &nbsp;
   <a href="#preguntas-frecuentes">Ayuda</a> &nbsp; · &nbsp;
   <a href="docs/SDK.md">SDK .NET</a>
@@ -17,12 +17,14 @@
 
 **Pulso convierte un móvil o una tableta Android en un panel de atajos para Windows.** Deja el móvil al lado del teclado y toca un botón para abrir una carpeta, pausar la música o hacer un recorte de pantalla. Edita los botones en el PC y verás los cambios en el móvil.
 
+**¿Ya usas Pulso?** [Actualiza el EXE y el APK](docs/GUIA.md#actualizar-pulso) para ver los iconos de tus programas en las dos pantallas. Conservas tus botones y la vinculación.
+
 ## Conecta tu móvil
 
-<a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.0.0/Pulso.apk"><img align="right" width="135" src="docs/img/qr-android.png" alt="Escanea este QR para descargar Pulso.apk desde GitHub"></a>
+<a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.1.0/Pulso.apk"><img align="right" width="135" src="docs/img/qr-android-1.1.png" alt="Escanea este QR para descargar Pulso.apk desde GitHub"></a>
 
-1. **En el PC**, abre [Pulso.exe](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.0.0/Pulso.exe) y pulsa **Vincular móvil**.
-2. **En Android**, escanea el QR o descarga [Pulso.apk](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.0.0/Pulso.apk). Instálalo y abre Pulso.
+1. **En el PC**, abre [Pulso.exe](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.1.0/Pulso.exe) y pulsa **Vincular móvil**.
+2. **En Android**, escanea el QR o descarga [Pulso.apk](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.1.0/Pulso.apk). Instálalo y abre Pulso.
 3. Conecta ambos a **la misma red**. En el móvil, escribe la IP que muestra Windows y pulsa **Conectar**.
 4. **Compara los ocho caracteres** de ambas pantallas. Si coinciden, pulsa **Coincide, vincular** en el PC.
 
@@ -41,6 +43,14 @@ Empiezas con **5 páginas y 60 botones**. Desliza el dedo para cambiar de págin
 | Atajo de teclado | Hacer un recorte con <kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>. |
 | Página web | Ir al calendario o a una lista de reproducción. |
 | Control multimedia | Pausar, silenciar o pasar a la pista siguiente. |
+
+### Reconoce tus aplicaciones de un vistazo
+
+En el editor, elige **Programa, archivo o carpeta → Buscar en Inicio y Escritorio**. Al seleccionar un programa, Pulso lee su icono en tu PC. Pulsa **Guardar** y aparecerá también en el móvil.
+
+![Página Accesos con los iconos de Unity Hub, Git Bash, Docker, LM Studio, carpetas de Windows y servicios web](docs/img/accesos.png)
+
+Puedes [elegir un símbolo o recuperar el icono original](docs/GUIA.md#iconos). Los programas y sus iconos dependen de cada equipo.
 
 ### Un botón para reabrir una pestaña cerrada
 
@@ -92,7 +102,7 @@ Pulso admite un móvil a la vez. Usa **Desvincular** en el PC y **Olvidar equipo
 
 ## Para desarrolladores
 
-El repositorio contiene **Pulso SDK para .NET 8 y .NET 10** y un contador que funciona sin teléfono. Las dos aplicaciones listas para usar se descargan desde [Releases](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.0.0).
+El repositorio contiene **Pulso SDK para .NET 8 y .NET 10** y un contador que funciona sin teléfono. Las dos aplicaciones listas para usar se descargan desde [Releases](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.1.0).
 
 [Guía del SDK](docs/SDK.md) · [Paquete NuGet](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v0.1.0) · [Ejemplo en C#](examples/Contador) · [Protocolo](docs/PROTOCOLO.md) · [182 iconos](docs/ICONOS.md)
 

@@ -1,4 +1,15 @@
-Pulso 1.0.0 - Third-party notices
+Pulso 1.1.0 - Third-party notices
+
+===== Web shortcut icons =====
+
+SVG Logos by Gil Barbara, via @iconify-json/logos 1.2.21 (CC0-1.0).
+https://github.com/gilbarbara/logos
+https://creativecommons.org/publicdomain/zero/1.0/
+The Windows app includes 96 px renders of google-gmail, google-drive,
+google-calendar, youtube-icon, spotify-icon, github-icon and openai-icon.
+Monochrome marks are displayed in white for contrast.
+Names and logos belong to their respective owners. Pulso is independent.
+Icons for installed Windows applications are read locally on each PC.
 
 ===== Lucide and Feather icons =====
 

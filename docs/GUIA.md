@@ -1,20 +1,20 @@
-[← Volver a Pulso](../README.md) · [Descargas y sumas SHA-256](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.0.0)
+[← Volver a Pulso](../README.md) · [Descargas y sumas SHA-256](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.1.0)
 
 # Guía de Pulso
 
 El móvil muestra el panel y envía la posición del botón que tocas. El PC busca la acción que le asignaste y la ejecuta. Por eso puedes usar un Android antiguo aunque el programa que quieras abrir solo funcione en Windows.
 
-[Instalación](#instalación) · [Vinculación](#vinculación) · [Botones](#botones) · [Cambiar de equipo](#cambiar-de-equipo) · [Si no conecta](#si-no-conecta)
+[Instalación](#instalación) · [Actualizar](#actualizar-pulso) · [Vinculación](#vinculación) · [Botones](#botones) · [Cambiar de equipo](#cambiar-de-equipo) · [Si no conecta](#si-no-conecta)
 
 ## Instalación
 
 ### En Windows x64
 
-1. Descarga [Pulso.exe](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.0.0/Pulso.exe) y guárdalo en una carpeta donde lo puedas dejar.
+1. Descarga [Pulso.exe](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.1.0/Pulso.exe) y guárdalo en una carpeta donde lo puedas dejar.
 2. Ábrelo con doble clic. El ejecutable incluye .NET. Si aparece un error de WebView2, instala [WebView2 Runtime de Microsoft](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download) y vuelve a abrir Pulso.
 3. Pulsa **Vincular móvil** en la esquina superior derecha.
 
-El EXE no tiene firma de editor. Windows puede mostrar «Editor desconocido». Puedes comparar la suma SHA-256 de tu archivo con la publicada en [GitHub Releases](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.0.0). Si lo descargaste en la carpeta Descargas, abre PowerShell allí y ejecuta el siguiente comando.
+El EXE no tiene firma de editor. Windows puede mostrar «Editor desconocido». Puedes comparar la suma SHA-256 de tu archivo con la publicada en [GitHub Releases](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.1.0). Si lo descargaste en la carpeta Descargas, abre PowerShell allí y ejecuta el siguiente comando.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 .\Pulso.exe
@@ -22,13 +22,22 @@ Get-FileHash -Algorithm SHA256 .\Pulso.exe
 
 ### En Android 4.4 o posterior
 
-<a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.0.0/Pulso.apk"><img align="right" width="135" src="img/qr-android.png" alt="QR para descargar el APK de Pulso"></a>
+<a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.1.0/Pulso.apk"><img align="right" width="135" src="img/qr-android-1.1.png" alt="QR para descargar el APK de Pulso"></a>
 
-1. Abre [Pulso.apk](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.0.0/Pulso.apk) en el móvil o escanea el QR con la cámara. También puedes copiar el archivo desde el PC por USB.
+1. Abre [Pulso.apk](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.1.0/Pulso.apk) en el móvil o escanea el QR con la cámara. También puedes copiar el archivo desde el PC por USB.
 2. Abre el APK desde **Descargas** o **Archivos** e instálalo. Android puede pedir permiso para instalar aplicaciones desde ese origen. Puedes retirarlo después.
 3. Abre **Pulso**. Verás una casilla para la IP del PC.
 
 El APK está firmado con la clave del proyecto y se distribuye fuera de Google Play. El QR lleva al mismo archivo de GitHub que el enlace de descarga.
+
+## Actualizar Pulso
+
+1. Guarda los cambios en el PC. Junto al reloj de Windows, haz clic derecho en el icono de Pulso y elige **Salir**.
+2. Sustituye el EXE anterior por [Pulso.exe 1.1.0](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.1.0/Pulso.exe) y ábrelo.
+3. En el mismo móvil, instala [Pulso.apk 1.1.0](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.1.0/Pulso.apk) sobre la versión anterior. Si Android te pregunta, elige **Actualizar**. No desinstales Pulso ni borres sus datos.
+4. Abre Pulso en Android. Se conserva la vinculación y el móvil recibe los iconos de los botones que ya tenías.
+
+Si todavía usas la versión 1.0 en uno de los dispositivos, seguirás viendo los símbolos en el móvil.
 
 ## Vinculación
 
@@ -52,9 +61,22 @@ Cuando aparezca **Conectado**, toca **Calculadora** en la página **Inicio** del
 1. En Windows, selecciona el botón que quieras cambiar. Para conservar los que ya tienes, pulsa **+** junto a las pestañas, crea una página y elige una posición vacía.
 2. En **Acción**, selecciona **Programa, archivo o carpeta**.
 3. Pulsa **Buscar en Inicio y Escritorio**. Escribe el nombre del programa y elígelo. Si no aparece, usa **Archivo** para seleccionar el ejecutable o un acceso directo. Para abrir una carpeta, pulsa **Carpeta**.
-4. Revisa el nombre, pulsa el icono para cambiarlo, elige un color y guarda. Prueba el botón en el móvil.
+4. Revisa el nombre y el icono que ha encontrado Windows, elige un color y pulsa **Guardar**. Prueba el botón en el móvil.
 
 Los accesos dependen del equipo. Si mueves o desinstalas un programa, tendrás que volver a elegir la ruta de ese botón.
+
+### Iconos
+
+El editor y el móvil muestran el icono que Pulso encuentra en el PC. Al cambiar el color, cambia el fondo del botón y el logotipo mantiene sus colores. Si Windows no proporciona una imagen, se muestra un símbolo.
+
+- Para elegir otro dibujo, pulsa el icono junto a **Nombre**, selecciona un símbolo y pulsa **Guardar**.
+- Para recuperar el original, abre el mismo selector, pulsa **Usar el icono de Windows** y guarda. En los accesos web compatibles aparece **Usar el icono del sitio**.
+
+![Selector del editor con la opción Usar el icono de Windows y la colección de símbolos](img/iconos.png)
+
+Pulso incluye los logotipos de YouTube, Spotify, GitHub, Gmail, Google Calendar, Google Drive y ChatGPT. Las demás webs pueden usar un símbolo de la colección. El botón **Navegador** de Inicio usa el icono del navegador predeterminado cuando está disponible.
+
+Las imágenes de los botones se envían al móvil vinculado por la red local. Las rutas de los programas se quedan en Windows. Pulso puede mostrar estos iconos sin consultar las páginas web.
 
 ### Enviar una combinación de teclas
 
