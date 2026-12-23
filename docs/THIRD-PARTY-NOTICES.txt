@@ -1,4 +1,4 @@
-Pulso for Windows 1.3.0 / Android 1.2.0 - Third-party notices
+Pulso for Windows 1.4.0 / Android 1.2.0 - Third-party notices
 
 ===== Web shortcut icons =====
 

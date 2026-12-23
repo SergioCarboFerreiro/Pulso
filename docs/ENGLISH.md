@@ -1,10 +1,10 @@
-[Pulso](../README.md) · [Guía en español](GUIA.md) · [Release notes and checksums](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.3.0)
+[Pulso](../README.md) · [Guía en español](GUIA.md) · [Release notes and checksums](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.4.0)
 
 # Pulso for Windows and Android
 
 Turn an Android phone or tablet into a shortcut panel for your PC. Tap a button to open an app, run a keyboard shortcut or control playback. Windows runs the action. The phone displays the buttons.
 
-[**Download for Windows x64**](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.exe) &nbsp; · &nbsp; [**Download for Android 4.4 or later**](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.apk)
+[**Download for Windows x64**](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.4.0/Pulso.exe) &nbsp; · &nbsp; [**Download for Android 4.4 or later**](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.4.0/Pulso.apk)
 
 [![Pulso on Android with app icons and media controls](img/android-en.png)](img/android-en.png)
 
@@ -29,13 +29,23 @@ Your custom names stay as you wrote them. Use version 1.2.0 or later on both dev
 4. Enter the IP address shown by Pulso on your PC and tap **Connect** on Android. Check that the eight characters on both screens match before confirming on the PC.
 5. On the **Home** page, tap **Calculator**. Windows should open the calculator.
 
+## Move buttons between pages
+
+In the Windows editor, **drag a button over another page tab** and hold it there briefly. When the grid changes, drop it in an empty slot to move it, or onto another button to swap them. Hold over a side arrow to browse several pages. Press **Esc** before dropping to cancel.
+
+[![File Explorer hovers over Save on the Editing page](img/move-en.png)](img/move-en.png)
+
+- Drop directly on a tab to use its first free slot. If the page is full, choose a button to swap or click **Cancel**.
+- Drop on the **+** next to the tabs to move the button to a new page. A panel can have up to 12 pages.
+- Pulso keeps the name, icon, color and action, then saves the layout and sends it to your paired phone.
+
 ## Drag a shortcut onto the panel
 
-In Windows 1.3.0, drag a desktop shortcut onto an empty **+** in the editor. Release it when you see **Drop here**. Pulso saves the name, icon and shortcut automatically. Tap the new button on Android to open the app.
+Drag a Windows desktop shortcut onto an empty **+** in the editor. Release it when you see **Drop here**. Pulso saves the name, icon and shortcut automatically. Tap the new button on Android to open the app.
 
 [![Drop a Windows shortcut onto the highlighted slot](img/drop-en.png)](img/drop-en.png)
 
-Drop up to 12 items onto the **+** next to the page tabs to fill available slots. Pulso creates another page if needed and asks before replacing an occupied button. Keep the original shortcuts in place so Windows can use their launch settings.
+Hold a shortcut over another tab or a side arrow to switch pages before dropping it. Drop up to 12 items onto the **+** next to the page tabs to fill available slots. Pulso creates another page if needed and asks before replacing an occupied button. Keep the original shortcuts in place so Windows can use their launch settings.
 
 ## Customize your panel
 

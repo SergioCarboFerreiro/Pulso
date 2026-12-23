@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.exe"><img src="docs/img/windows.png" width="296" alt="Descargar Pulso.exe para Windows x64"></a>
+  <a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.4.0/Pulso.exe"><img src="docs/img/windows.png" width="296" alt="Descargar Pulso.exe para Windows x64"></a>
   &nbsp;
-  <a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.apk"><img src="docs/img/android.png" width="296" alt="Descargar Pulso.apk para Android 4.4 o posterior"></a>
+  <a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.4.0/Pulso.apk"><img src="docs/img/android.png" width="296" alt="Descargar Pulso.apk para Android 4.4 o posterior"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.3.0">v1.3.0</a> &nbsp; · &nbsp;
+  <a href="https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.4.0">v1.4.0</a> &nbsp; · &nbsp;
   <a href="docs/ENGLISH.md">English guide</a> &nbsp; · &nbsp;
   <a href="#galería">Galería</a> &nbsp; · &nbsp;
   <a href="docs/GUIA.md">Guía visual</a> &nbsp; · &nbsp;
@@ -21,14 +21,14 @@
 
 **Español o inglés.** Elige el idioma en la barra superior de Windows y en la rueda dentada de Android. Cada dispositivo recuerda tu elección. [Cómo cambiar el idioma](docs/GUIA.md#idioma) · [Switch to English](docs/ENGLISH.md#choose-your-language)
 
-**Nuevo en Windows 1.3** · [Arrastra un acceso directo al panel](#arrastra-un-acceso-directo) y aparecerá en Android con su nombre e icono. Si ya tienes el APK 1.2.0, [solo tienes que actualizar el EXE](docs/GUIA.md#actualizar-pulso).
+**Nuevo en Windows 1.4** · [Mueve botones entre páginas](#mueve-botones-entre-páginas) sin volver a crearlos. Si ya tienes el APK 1.2.0, [solo tienes que actualizar el EXE](docs/GUIA.md#actualizar-pulso).
 
 ## Conecta tu móvil
 
-<a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.apk"><img align="right" width="135" src="docs/img/qr-android-1.3.png" alt="Escanea este QR para descargar Pulso.apk desde GitHub"></a>
+<a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.4.0/Pulso.apk"><img align="right" width="135" src="docs/img/qr-android-1.4.png" alt="Escanea este QR para descargar Pulso.apk desde GitHub"></a>
 
-1. **En el PC**, abre [Pulso.exe](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.exe) y pulsa **Vincular móvil**.
-2. **En Android**, escanea el QR o descarga [Pulso.apk](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.apk). Instálalo y abre Pulso.
+1. **En el PC**, abre [Pulso.exe](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.4.0/Pulso.exe) y pulsa **Vincular móvil**.
+2. **En Android**, escanea el QR o descarga [Pulso.apk](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.4.0/Pulso.apk). Instálalo y abre Pulso.
 3. Conecta ambos a **la misma red**. En el móvil, escribe la IP que muestra Windows y pulsa **Conectar**.
 4. **Compara los ocho caracteres** de ambas pantallas. Si coinciden, pulsa **Coincide, vincular** en el PC.
 
@@ -36,6 +36,16 @@ Prueba el botón **Calculadora** de la página **Inicio**. Si se abre la calcula
 
 > [!NOTE]
 > El QR descarga la aplicación de Android. La vinculación se hace dentro de Pulso. El EXE incluye .NET y puede aparecer como «Editor desconocido». Consulta los [requisitos y avisos de instalación](docs/GUIA.md#instalación).
+
+## Mueve botones entre páginas
+
+En el editor de Windows, **arrastra un botón hasta otra pestaña** y espera un instante sin soltarlo. Cuando aparezca la página, suéltalo en un hueco libre o encima de otro botón para intercambiarlos. También puedes pasar de página con las flechas laterales.
+
+| 1. Lleva Explorador a la página Edición | 2. Suéltalo sobre Guardar |
+| :---: | :---: |
+| [![En Edición, Guardar se resalta en ámbar al arrastrar Explorador](docs/img/mover.png)](docs/img/mover.png) | [![Explorador ocupa su sitio y Guardar pasa a Inicio](docs/img/intercambio.png)](docs/img/intercambio.png) |
+
+**¿Te vale cualquier hueco?** Suelta el botón directamente en el nombre de la página. Si está llena, Pulso te deja elegir qué botón intercambiar. [Ver todas las opciones](docs/GUIA.md#mover-botones-entre-páginas)
 
 ## Arrastra un acceso directo
 
@@ -131,7 +141,7 @@ Pulso admite un móvil a la vez. Usa **Desvincular** en el PC y **Olvidar equipo
 
 ## Para desarrolladores
 
-El repositorio contiene **Pulso SDK para .NET 8 y .NET 10** y un contador que funciona sin teléfono. Las dos aplicaciones listas para usar se descargan desde [Releases](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.3.0).
+El repositorio contiene **Pulso SDK para .NET 8 y .NET 10** y un contador que funciona sin teléfono. Las dos aplicaciones listas para usar se descargan desde [Releases](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.4.0).
 
 [Guía del SDK](docs/SDK.md) · [Paquete NuGet](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v0.1.0) · [Ejemplo en C#](examples/Contador) · [Protocolo](docs/PROTOCOLO.md) · [182 iconos](docs/ICONOS.md)
 

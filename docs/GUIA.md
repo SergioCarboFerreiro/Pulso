@@ -1,20 +1,20 @@
-[← Volver a Pulso](../README.md) · [English guide](ENGLISH.md) · [Descargas y sumas SHA-256](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.3.0)
+[← Volver a Pulso](../README.md) · [English guide](ENGLISH.md) · [Descargas y sumas SHA-256](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.4.0)
 
 # Guía de Pulso
 
 El móvil muestra el panel y envía la posición del botón que tocas. El PC busca la acción que le asignaste y la ejecuta. Por eso puedes usar un Android antiguo aunque el programa que quieras abrir solo funcione en Windows.
 
-[Instalación](#instalación) · [Actualizar](#actualizar-pulso) · [Idioma](#idioma) · [Vinculación](#vinculación) · [Botones](#botones) · [Cambiar de equipo](#cambiar-de-equipo) · [Si no conecta](#si-no-conecta)
+[Instalación](#instalación) · [Actualizar](#actualizar-pulso) · [Idioma](#idioma) · [Vinculación](#vinculación) · [Botones](#botones) · [Mover entre páginas](#mover-botones-entre-páginas) · [Cambiar de equipo](#cambiar-de-equipo) · [Si no conecta](#si-no-conecta)
 
 ## Instalación
 
 ### En Windows x64
 
-1. Descarga [Pulso.exe](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.exe) y guárdalo en una carpeta donde lo puedas dejar.
+1. Descarga [Pulso.exe](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.4.0/Pulso.exe) y guárdalo en una carpeta donde lo puedas dejar.
 2. Ábrelo con doble clic. El ejecutable incluye .NET. Si aparece un error de WebView2, instala [WebView2 Runtime de Microsoft](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download) y vuelve a abrir Pulso.
 3. Pulsa **Vincular móvil** en la esquina superior derecha.
 
-El EXE no tiene firma de editor. Windows puede mostrar «Editor desconocido». Puedes comparar la suma SHA-256 de tu archivo con la publicada en [GitHub Releases](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.3.0). Si lo descargaste en la carpeta Descargas, abre PowerShell allí y ejecuta el siguiente comando.
+El EXE no tiene firma de editor. Windows puede mostrar «Editor desconocido». Puedes comparar la suma SHA-256 de tu archivo con la publicada en [GitHub Releases](https://github.com/SergioCarboFerreiro/Pulso/releases/tag/v1.4.0). Si lo descargaste en la carpeta Descargas, abre PowerShell allí y ejecuta el siguiente comando.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 .\Pulso.exe
@@ -22,9 +22,9 @@ Get-FileHash -Algorithm SHA256 .\Pulso.exe
 
 ### En Android 4.4 o posterior
 
-<a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.apk"><img align="right" width="135" src="img/qr-android-1.3.png" alt="QR para descargar el APK de Pulso"></a>
+<a href="https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.4.0/Pulso.apk"><img align="right" width="135" src="img/qr-android-1.4.png" alt="QR para descargar el APK de Pulso"></a>
 
-1. Abre [Pulso.apk](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.apk) en el móvil o escanea el QR con la cámara. También puedes copiar el archivo desde el PC por USB.
+1. Abre [Pulso.apk](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.4.0/Pulso.apk) en el móvil o escanea el QR con la cámara. También puedes copiar el archivo desde el PC por USB.
 2. Abre el APK desde **Descargas** o **Archivos** e instálalo. Android puede pedir permiso para instalar aplicaciones desde ese origen. Puedes retirarlo después.
 3. Abre **Pulso**. Verás una casilla para la IP del PC.
 
@@ -33,8 +33,8 @@ El APK está firmado con la clave del proyecto y se distribuye fuera de Google P
 ## Actualizar Pulso
 
 1. Guarda los cambios en el PC. Junto al reloj de Windows, haz clic derecho en el icono de Pulso y elige **Salir**.
-2. Sustituye el EXE anterior por [Pulso.exe 1.3.0](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.exe) y ábrelo.
-3. Si ya tienes el APK 1.2.0, sáltate este paso. Si usas un APK anterior, instala [Pulso.apk 1.2.0](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.3.0/Pulso.apk) sobre la versión anterior. Si Android te pregunta, elige **Actualizar**. No desinstales Pulso ni borres sus datos.
+2. Sustituye el EXE anterior por [Pulso.exe 1.4.0](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.4.0/Pulso.exe) y ábrelo.
+3. Si ya tienes el APK 1.2.0, sáltate este paso. Si usas un APK anterior, instala [Pulso.apk 1.2.0](https://github.com/SergioCarboFerreiro/Pulso/releases/download/v1.4.0/Pulso.apk) sobre la versión anterior. Si Android te pregunta, elige **Actualizar**. No desinstales Pulso ni borres sus datos.
 4. Abre Pulso en Android. Se conserva la vinculación y el móvil recibe los iconos de los botones que ya tenías.
 
 Si todavía usas la versión 1.0 en uno de los dispositivos, seguirás viendo los símbolos en el móvil.
@@ -71,6 +71,34 @@ Cuando aparezca **Conectado**, toca **Calculadora** en la página **Inicio** del
 
 ## Botones
 
+### Mover botones entre páginas
+
+En Windows, arrastra un botón de tu panel y mantenlo un instante sobre el nombre de otra página. Cuando cambie la cuadrícula, sigue arrastrando hasta la posición que quieras. También puedes mantener el botón sobre una flecha lateral para recorrer varias páginas. Pulsa **Esc** antes de soltar para cancelar.
+
+| Dónde sueltas el botón | Qué hace Pulso |
+| --- | --- |
+| Un hueco libre | Mueve el botón y deja vacío su sitio anterior. |
+| Otro botón | Intercambia los dos botones, aunque estén en páginas distintas. |
+| El nombre de una página | Ocupa el primer hueco libre. Si está llena, te deja elegir el intercambio o cancelar. |
+| El **+** de las pestañas | Crea una página y coloca el botón en la primera posición. El límite es de 12 páginas. |
+
+En este ejemplo, arrastras **Explorador** desde **Inicio** hasta la pestaña **Edición**. Al soltarlo sobre **Guardar**, los dos cambian de sitio.
+
+| Antes de soltar | Después del intercambio |
+| :---: | :---: |
+| [![Guardar aparece resaltado en ámbar](img/mover.png)](img/mover.png) | [![Explorador en la segunda fila de Edición](img/intercambio.png)](img/intercambio.png) |
+
+El botón conserva su nombre, icono, color y acción. Pulso guarda la nueva distribución y la envía al móvil vinculado.
+
+<details>
+<summary><strong>¿Qué veo si suelto el botón en una pestaña llena?</strong></summary>
+
+Al soltar **Explorador** en la pestaña **Accesos**, Pulso muestra sus doce botones. Haz clic en el que quieras enviar a **Inicio** a cambio de **Explorador**. Si prefieres dejar el panel como estaba, pulsa **Cancelar**.
+
+[![Selector para intercambiar Explorador con un botón de la página Accesos](img/pagina-llena.png)](img/pagina-llena.png)
+
+</details>
+
 ### Arrastrar accesos
 
 Abre el editor de Windows y deja a la vista el escritorio o el Explorador de archivos. Arrastra un acceso directo hasta el panel. Cuando aparezca **Soltar aquí**, suelta el ratón. El botón se guarda y se sincroniza automáticamente.
@@ -82,6 +110,8 @@ Abre el editor de Windows y deja a la vista el escritorio o el Explorador de arc
 | Un **+** vacío del panel | Coloca el botón en esa posición. |
 | El **+** junto a las páginas | Usa el primer hueco libre de la página actual. Si está llena, crea una página de aplicaciones. |
 | Un botón ocupado | Te muestra los dos nombres y te pide confirmación antes de reemplazarlo. |
+
+También puedes mantener un acceso de Windows sobre una pestaña o una flecha lateral para ir a otra página antes de soltarlo.
 
 Puedes arrastrar hasta doce elementos juntos. El primero va a la posición elegida y el resto ocupa huecos libres. Si no caben y se ha alcanzado el límite de doce páginas, el grupo se queda sin añadir. Puedes volver a intentarlo en otra página.
 
